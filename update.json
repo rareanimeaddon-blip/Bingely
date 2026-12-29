@@ -1,0 +1,10 @@
+{
+  "versionCode": 13,
+  "versionName": "0.9.1",
+  "apkUrl": "https://github.com/rareanimeaddon-blip/bingely/releases/download/v0.9.1/bingely-0.9.1.apk",
+  "changelog": "Top 10 for all 28 networks with folders (Top 10, Popular, Trending, Coming Soon, New Arrivals), Top 10 no longer disappears (last-good cache), AutoSync fixed: auto-runs on Play, reference/audio/tap chain, saved sync kept, status + confidence shown.",
+  "minVersionCode": 0,
+  "mandatory": false,
+  "sha256": "c3683a3300aae3bda044ccba2be9cc85273c4386e15a331b035817f4ac6f8966",
+  "sizeBytes": 54070659
+}
