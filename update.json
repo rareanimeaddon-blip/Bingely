@@ -1,10 +1,1 @@
-{
-  "versionCode": 13,
-  "versionName": "0.9.1",
-  "apkUrl": "https://github.com/rareanimeaddon-blip/bingely/releases/download/v0.9.1/bingely-0.9.1.apk",
-  "changelog": "Top 10 for all 28 networks with folders (Top 10, Popular, Trending, Coming Soon, New Arrivals), Top 10 no longer disappears (last-good cache), AutoSync fixed: auto-runs on Play, reference/audio/tap chain, saved sync kept, status + confidence shown.",
-  "minVersionCode": 0,
-  "mandatory": false,
-  "sha256": "c3683a3300aae3bda044ccba2be9cc85273c4386e15a331b035817f4ac6f8966",
-  "sizeBytes": 54070659
-}
+{"apkUrl":"https://github.com/rareanimeaddon-blip/bingely/releases/download/v0.9.2/bingely-0.9.2.apk","changelog":"Network folders get full Explore: all genres + Type/Sort/Year/Language/Rating filters with counts and load more. New grouped Sources sheet (providers clubbed, qualities inside, Verified/Dead, filters, sort, auto-pick banner) and decluttered Subtitles sheet (languages, grouped options with Sunsync pinned, Sync & Style). Play never shows a picker. Merged audio fixed: every language across all sources listed. Trailers fixed: visitorData bot-wall bypass, alternate streams, nocookie embed fallback. Binge group (next episode keeps provider/quality/release), AniSkip anime OP/ED skip, forced/preferred-only subtitles + secondary-language fallback, Continue Watching spoiler blur + sort + Upcoming row, living cards (long-press grows, trailer in card, end time, quick actions), add-on catalogs as home rows + hero source picker, mpv upscaling shaders (Anime4K/ArtCNN download), audio passthrough and HDR tone-mapping settings.","mandatory":false,"minVersionCode":0,"sha256":"9391bf68aa3823d31d5e39499217457bdcf88f52896a7c79c6d7ea52e0236b17","sizeBytes":54398398,"versionCode":14,"versionName":"0.9.2"}
